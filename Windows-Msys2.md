@@ -31,6 +31,6 @@ https://www.msys2.org/docs/package-management
 ## Nice to have
 
 ```
-> pacman -S mingw-w64-x86_64-pyserial mingw-w64-x86_64-crcmod
+> pacman -S mingw-w64-x86_64-python3-pyserial mingw-w64-x86_64-python3-crcmod
 
 ```
