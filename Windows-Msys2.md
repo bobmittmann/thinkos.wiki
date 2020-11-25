@@ -27,6 +27,7 @@ https://www.msys2.org/docs/package-management
 > pacman -S mingw-w64-x86_64-perl mingw-w64-x86_64-imagemagick mingw-w64-x86_64-graphviz
 > pacman -S mingw-w64-x86_64-python3-sphinx  mingw-w64-x86_64-python3-sphinx_rtd_theme
 > pacman -S mingw-w64-x86_64-python3-pip
+> python3 -m pip install fspath
 ```
 
 ## Nice to have
