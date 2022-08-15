@@ -14,11 +14,11 @@ https://www.msys2.org/docs/package-management
 ## Packages need for development
 
 ```
-> pacman -S mingw-w64-x86_64-toolchain 
-> pacman -S mingw-w64-x86_64-python3 mingw-w64-x86_64-indent
 > pacman -S tar make openssh git 
+> pacman -S mingw-w64-x86_64-toolchain 
+> pacman -S mingw-w64-x86_64-indent
 > pacman -S mingw-w64-x86_64-arm-none-eabi-toolchain
-
+> pacman -S mingw-w64-x86_64-python3 mingw-w64-x86_64-python3-yaml
 ```
 
 ## Documentation
