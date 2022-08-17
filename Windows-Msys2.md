@@ -34,5 +34,6 @@ https://www.msys2.org/docs/package-management
 
 ```
 > pacman -S mingw-w64-x86_64-python3-pyserial mingw-w64-x86_64-python3-crcmod
+> pacman -S vim
 
 ```
